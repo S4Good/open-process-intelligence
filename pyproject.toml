@@ -30,6 +30,22 @@ keywords = [
     "event-log"
 ]
 
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Topic :: Software Development :: Libraries :: Python Modules"
+]
+
+[project.urls]
+Homepage = "https://github.com/S4Good/open-process-intelligence"
+Repository = "https://github.com/S4Good/open-process-intelligence"
+Issues = "https://github.com/S4Good/open-process-intelligence/issues"
+Changelog = "https://github.com/S4Good/open-process-intelligence/blob/main/CHANGELOG.md"
+
 [project.optional-dependencies]
 dev = [
     "pytest",
