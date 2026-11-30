@@ -1,5 +1,12 @@
 # Open Process Intelligence (OPI)
 
+[![CI](https://github.com/S4Good/open-process-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/S4Good/open-process-intelligence/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![License](https://img.shields.io/badge/License-AGPL--3.0-orange)
+![Version](https://img.shields.io/badge/version-0.1.0-blue)
+![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)
+![Status](https://img.shields.io/badge/status-alpha-yellow)
+
 Open-source, local-first process intelligence for everyone.
 
 ## Mission
