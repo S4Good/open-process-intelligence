@@ -36,6 +36,111 @@ enterprise software or mandatory cloud subscriptions.
 - Apache Parquet
 - Pytest
 
+## Installation
+
+OPI requires Python 3.12.
+
+After publication on PyPI:
+
+```bash
+pip install open-process-intelligence
+```
+
+### Installation from source
+
+```bash
+git clone https://github.com/S4Good/open-process-intelligence.git
+cd open-process-intelligence
+python -m pip install .
+```
+
+### Development installation
+
+```bash
+python -m pip install -e ".[dev,demo]"
+```
+
+## Quick Start
+
+Analyze a business process using a Pandas DataFrame.
+
+```python
+import pandas as pd
+
+from opi.analytics import analyze_performance, discover_variants
+from opi.discovery import discover_process
+
+events = pd.DataFrame(
+    {
+        "case_id": ["1", "1", "1", "2", "2", "2"],
+        "activity": [
+            "Order Received",
+            "Order Processed",
+            "Order Delivered",
+            "Order Received",
+            "Order Processed",
+            "Order Delivered",
+        ],
+        "event_timestamp": pd.to_datetime(
+            [
+                "2026-01-01 08:00",
+                "2026-01-01 10:00",
+                "2026-01-01 14:00",
+                "2026-01-02 09:00",
+                "2026-01-02 12:00",
+                "2026-01-02 18:00",
+            ],
+            utc=True,
+        ),
+    }
+)
+
+print("=== Process Discovery ===")
+print(discover_process(events))
+
+print("\n=== Process Variants ===")
+print(discover_variants(events))
+
+print("\n=== Process Performance ===")
+print(analyze_performance(events))
+
+```
+
+### Expected Results
+
+| Metric | Result |
+|---|---|
+| Cases | 2 |
+| Events | 6 |
+| Activities | 3 |
+| Process variants | 1 |
+| Average duration | 7.5 hours |
+| Minimum duration | 6 hours |
+| Maximum duration | 9 hours |
+
+The example runs locally without external datasets,
+database servers or cloud services.
+
+## Input Data Format
+
+OPI expects an event log containing three essential columns:
+
+| Column | Description |
+|---|---|
+| case_id | Unique process instance identifier |
+| activity | Name of the executed activity |
+| event_timestamp | Timestamp of the event |
+
+Examples of process instances include customer orders,
+support tickets, invoices and delivery requests.
+
+## Testing
+
+```bash
+python -m pytest -q
+python -m ruff check .
+```
+
 ## Architecture
 
 OPI separates its reusable analytical engine from

@@ -16,9 +16,9 @@ authors = [
 ]
 
 dependencies = [
-    "pandas",
-    "pm4py",
-    "pyarrow"
+    "pandas>=3.1.1,<4",
+    "pm4py>=2.7.23.15,<2.8",
+    "pyarrow>=26.0.1,<27"
 ]
 
 keywords = [
@@ -47,6 +47,12 @@ Issues = "https://github.com/S4Good/open-process-intelligence/issues"
 Changelog = "https://github.com/S4Good/open-process-intelligence/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
+demo = [
+    "duckdb==2.0.1",
+    "PyYAML==6.0.4",
+    "graphviz==0.21"
+]
+
 dev = [
     "pytest",
     "ruff",
