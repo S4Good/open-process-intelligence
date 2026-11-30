@@ -3,7 +3,7 @@
 [![CI](https://github.com/S4Good/open-process-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/S4Good/open-process-intelligence/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
 ![License](https://img.shields.io/badge/License-AGPL--3.0-orange)
-![Version](https://img.shields.io/badge/version-0.1.0-blue)
+[![PyPI](https://img.shields.io/pypi/v/open-process-intelligence)](https://pypi.org/project/open-process-intelligence/)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)
 ![Status](https://img.shields.io/badge/status-alpha-yellow)
 
@@ -40,7 +40,7 @@ enterprise software or mandatory cloud subscriptions.
 
 OPI requires Python 3.12.
 
-After publication on PyPI:
+Install directly from PyPI:
 
 ```bash
 pip install open-process-intelligence
@@ -159,6 +159,28 @@ industry-specific demonstration projects.
 - 50,000 process events
 - 28 passing automated tests
 
+## Real-World Benchmark
+
+OPI v0.1.0 was evaluated against the publicly available
+Sepsis Cases hospital event log.
+
+| Metric | Result |
+|---|---:|
+| Real-world cases | 1,050 |
+| Process events | 15,214 |
+| Activities | 16 |
+| Process variants | 846 |
+| Distinct transitions | 115 |
+| Independent verification checks | 21/21 passed |
+
+All compared analytical results agreed with an independently
+implemented reference calculation under the selected
+event-ordering and numerical conventions.
+
+[Read the full benchmark case study](docs/benchmarks/sepsis-case-study.md)
+
+![Real-world process discovery](docs/benchmarks/sepsis-process-map.png)
+
 ## Roadmap
 
 - Generic CSV and Excel import
@@ -168,7 +190,7 @@ industry-specific demonstration projects.
 - Object-centric process mining
 - Business object modeling
 - Process automation
-- PyPI distribution
+- Automated release publishing
 - Standalone desktop application
 
 ## Principles
@@ -182,7 +204,7 @@ industry-specific demonstration projects.
 ## Project Status
 
 Early development (v0.1.0).
-Not yet published on PyPI or ready for production use.
+Published on PyPI and GitHub Releases. Alpha software; not yet recommended for production use.
 
 ## Author
 
