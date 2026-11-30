@@ -1,0 +1,28 @@
+company:
+  name: Nexora Technologies
+  employees: 5000
+  support_agents: 50
+
+simulation:
+  random_seed: 42
+  incident_count: 10000
+  start_date: "2025-01-01"
+  end_date: "2025-12-31"
+  timezone: Europe/Berlin
+
+priorities:
+  P1: 0.05
+  P2: 0.15
+  P3: 0.50
+  P4: 0.30
+
+anomalies:
+  ticket_ping_pong: 0.22
+  reopened_incidents: 0.12
+  vendor_delays: 0.15
+  vip_fast_track: 0.05
+  duplicate_incidents: 0.03
+  misclassified_incidents: 0.08
+  missing_timestamps: 0.01
+  duplicate_audit_records: 0.02
+  incorrect_event_order: 0.01

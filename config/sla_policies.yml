@@ -1,0 +1,20 @@
+sla:
+  P1:
+    name: Critical
+    response_minutes: 15
+    resolution_minutes: 240
+
+  P2:
+    name: High
+    response_minutes: 30
+    resolution_minutes: 480
+
+  P3:
+    name: Medium
+    response_minutes: 120
+    resolution_minutes: 1440
+
+  P4:
+    name: Low
+    response_minutes: 240
+    resolution_minutes: 4320

@@ -1,0 +1,48 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Testing and linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Generated datasets
+data/raw/*
+data/staging/*
+data/curated/*
+data/ground_truth/*
+!data/**/.gitkeep
+
+# Local databases
+*.duckdb
+*.duckdb.wal
+
+# IDE and OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Python package build artifacts
+build/
+dist/
+dist-corrected/
+*.egg-info/
+.eggs/
+
+# Release testing
+.release-test/
+
+# Generated analytical reports
+reports/itsm_analysis.json
